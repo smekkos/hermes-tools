@@ -4,5 +4,5 @@
 #
 # name      version  policy  repo               url ({version} is substituted)                                                       member (path inside the archive)  sha256 (of the archive)                                           require (must appear in --version, "-" = nothing)
 himalaya    2.1.0    patch   pimalaya/himalaya  https://github.com/pimalaya/himalaya/releases/download/v{version}/himalaya.x86_64-linux.tgz  himalaya                          683a2ab8e1534f01e6bda3a69e204d564c31fbfbe20511fc7bc60b67f2e85884  +msgraph
-gh          2.107.0  minor   cli/cli            https://github.com/cli/cli/releases/download/v{version}/gh_{version}_linux_amd64.tar.gz       gh_{version}_linux_amd64/bin/gh   3ff57ee1d323cf8ccb836f8fa4e59b9490aec0ebf596478e90f2ddd796bbb270  -
-uv          0.13.15  minor   astral-sh/uv       https://github.com/astral-sh/uv/releases/download/{version}/uv-x86_64-unknown-linux-musl.tar.gz  uv-x86_64-unknown-linux-musl/uv   9312d81a64fc84137f4dadcd7159dbe5d646abb5d1d409a7f3c5a3ba2f6eed3b  -
+gh          2.108.0  minor   cli/cli            https://github.com/cli/cli/releases/download/v{version}/gh_{version}_linux_amd64.tar.gz       gh_{version}_linux_amd64/bin/gh   09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e  -
+uv          0.14.0  minor   astral-sh/uv       https://github.com/astral-sh/uv/releases/download/{version}/uv-x86_64-unknown-linux-musl.tar.gz  uv-x86_64-unknown-linux-musl/uv   faea6f7a44be208b108a0356a889cad02491e558920276c8622cf8c9d2caca08  -
